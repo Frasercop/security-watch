@@ -21,6 +21,6 @@ Open a site-update issue explaining the change and why it would help. To make th
 
 Only share information that is already public and that you have permission to share. Do not include passwords, access tokens, private personal information, or details of an unreported vulnerability in issues or pull requests. See [SECURITY.md](SECURITY.md) for safe reporting guidance.
 
-Original text you contribute is shared under the repository's [CC BY 4.0 license](LICENSE). Only submit original work you have the right to share. Linked or quoted third-party material stays under its own terms.
+Code contributions are shared under the repository's [GNU GPLv3 license](LICENSE-CODE). Original text and documentation contributions are shared under [CC BY 4.0](LICENSE). Only submit work you have the right to share. Linked or quoted third-party material stays under its own terms.
 
 Maintainers review submissions for relevance, accuracy, clarity, and source quality. They may ask for changes before accepting a contribution.
