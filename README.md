@@ -16,12 +16,11 @@ Open a new issue and include:
 
 Open a new issue explaining the change you'd like. To make the change yourself, fork this repository, create a branch in your fork, and open a pull request with your changes for review.
 
-## Other good repository practices
+## Project guidelines
 
-As the project grows, consider adding:
+- Read the [contributing guide](CONTRIBUTING.md) before submitting a resource or site update.
+- Follow the [security policy](SECURITY.md) when handling vulnerability information.
+- Help keep discussions welcoming by following the [Code of Conduct](CODE_OF_CONDUCT.md).
+- See the [license](LICENSE) for reuse terms. Third-party material remains under its source's terms.
 
-- A `CONTRIBUTING.md` with source-quality standards, review guidance, and how to report corrections.
-- A `SECURITY.md` explaining how to report security issues safely, including where to report vulnerabilities instead of posting sensitive details publicly.
-- Issue and pull request templates that prompt for links, dates, evidence, and a clear description.
-- A `LICENSE` explaining how others may reuse the project's content.
-- A `CODE_OF_CONDUCT.md` setting expectations for respectful participation.
+When opening an issue, use the resource or site-update template. Pull requests also have a template to help with review.
