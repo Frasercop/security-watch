@@ -15,3 +15,13 @@ Open a new issue and include:
 ## Suggest a site update
 
 Open a new issue explaining the change you'd like. To make the change yourself, fork this repository, create a branch in your fork, and open a pull request with your changes for review.
+
+## Other good repository practices
+
+As the project grows, consider adding:
+
+- A `CONTRIBUTING.md` with source-quality standards, review guidance, and how to report corrections.
+- A `SECURITY.md` explaining how to report security issues safely, including where to report vulnerabilities instead of posting sensitive details publicly.
+- Issue and pull request templates that prompt for links, dates, evidence, and a clear description.
+- A `LICENSE` explaining how others may reuse the project's content.
+- A `CODE_OF_CONDUCT.md` setting expectations for respectful participation.
