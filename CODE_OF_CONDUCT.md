@@ -15,4 +15,4 @@ Harassment, discrimination, threats, personal attacks, and sharing another perso
 
 ## Raising a concern
 
-Contact the repository maintainers privately through GitHub. Please do not include sensitive information in a public issue. Maintainers may edit or remove content, close a discussion, or block someone who repeatedly violates this code.
+Contact the repository maintainers privately at [sys-admin@vcn.ca](mailto:sys-admin@vcn.ca). Please do not include sensitive information in a public issue. Maintainers may edit or remove content, close a discussion, or block someone who repeatedly violates this code.
