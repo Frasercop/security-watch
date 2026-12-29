@@ -8,9 +8,12 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
-    "preview": "astro preview"
+    "preview": "astro preview",
+    "import:cso": "node scripts/import-cso-feed.mjs",
+    "test": "node --test"
   },
   "dependencies": {
-    "astro": "7.5.2"
+    "astro": "7.5.2",
+    "fast-xml-parser": "^5.12.2"
   }
 }
